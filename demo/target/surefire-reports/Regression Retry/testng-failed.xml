@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Regression Retry]" verbose="0">
+  <test thread-count="5" name="Previously failing tests(failed)" verbose="0">
+    <classes>
+      <class name="ohrm.UserListTest">
+        <methods>
+          <include name="afterMethod"/>
+          <include name="beforeSuite"/>
+          <include name="beforeMethod"/>
+          <include name="verifyTheUserListInAscendingDescendingOrder"/>
+        </methods>
+      </class> <!-- ohrm.UserListTest -->
+    </classes>
+  </test> <!-- Previously failing tests(failed) -->
+</suite> <!-- Failed suite [Regression Retry] -->

@@ -1,0 +1,12 @@
+<suite name = "Api Testing Regression ">
+    <test>
+        <classes>
+
+            <!-- <class name ="demo.api.UserApiTest"> </class>  -->
+            <class name ="demo.api.ApiTest"> </class>
+        
+        </classes>
+
+    </test>
+
+</suite>

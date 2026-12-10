@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="methods" name="Failed suite [ParallelSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="4" parallel="methods" name="RegressionTests(failed)" verbose="0">
+    <classes>
+      <class name="ohrm.LocationsTest">
+        <methods>
+          <include name="afterMethod"/>
+          <include name="verifyErrorWhenMandatoryFieldsAreEmpty"/>
+          <include name="verifySaveLocationWithAllValidDetails"/>
+          <include name="verifyAddLocationFormFields"/>
+          <include name="verifySavedLocationCanBeSearchedInList"/>
+          <include name="beforeSuite"/>
+          <include name="beforeMethod"/>
+          <include name="verifyErrorForInvalidPhoneAndZipFormat"/>
+          <include name="verifySaveLocationWithMandatoryFieldsOnly"/>
+          <include name="verifyNavigationToLocationsPage"/>
+          <include name="verifyNameFieldMaxLengthValidation"/>
+        </methods>
+      </class> <!-- ohrm.LocationsTest -->
+      <class name="ohrm.LocationListTest">
+        <methods>
+          <include name="afterMethod"/>
+          <include name="beforeSuite"/>
+          <include name="verifyEditIconNavigation"/>
+          <include name="verifyIndividualRowCheckboxSelection"/>
+          <include name="beforeMethod"/>
+          <include name="verifyBehaviorWhenZeroRecordsExist"/>
+          <include name="verifyRecordDeletionAndCountUpdate"/>
+          <include name="verifyDeleteIconConfirmationPrompt"/>
+          <include name="verifySortingOnSortableColumns"/>
+          <include name="verifyTableHeadersAndDataAlignment"/>
+        </methods>
+      </class> <!-- ohrm.LocationListTest -->
+    </classes>
+  </test> <!-- RegressionTests(failed) -->
+</suite> <!-- Failed suite [ParallelSuite] -->

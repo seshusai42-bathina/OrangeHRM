@@ -1,0 +1,16 @@
+<!-- resources 
+https://www.geeksforgeeks.org/software-testing/how-to-create-test-suite-in-testng/ 
+-->
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Ui Automation">
+       <test name="add new user regression">       
+              <classes>
+                      <class name="ohrm.JobTest"> </class>
+                      <class name="ohrm.LocationListTest"> </class>
+                      <class name="ohrm.LocationTest"> </class>
+                      <class name="ohrm.UserListTest"> </class>
+              </classes>
+      </test>
+</suite>

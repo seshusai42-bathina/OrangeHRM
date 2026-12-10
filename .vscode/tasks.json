@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run TestNG suite",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"-f",
+				"demo/pom.xml",
+				"test",
+				"-DsuiteXmlFile=demo/testng.xml"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Run TestNG suite quoted",
+			"type": "shell",
+			"command": "Set-Location 'e:\\progarms\\ui-location\\demo'; mvn test '-DsuiteXmlFile=testng.xml'",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}

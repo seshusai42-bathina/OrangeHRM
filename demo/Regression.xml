@@ -1,0 +1,17 @@
+<suite name = "Api Testing Regression ">
+    <test name ="Api Tests">
+        <classes> 
+            <class name ="API.ApiTest"> </class>
+        </classes>
+    </test>
+
+    <test name="Ui Automations">       
+              <classes>
+                      <class name="ohrm.JobTest"> </class>
+                      <class name="ohrm.LocationListTest"> </class>
+                      <class name ="ohrm.LocationsTest"> </class>
+                      <class name="ohrm.UserListTest"> </class>
+              </classes>
+      </test>
+
+</suite>

@@ -1,0 +1,22 @@
+<suite name="Regression Retry">
+    <test name="Previously failing tests">
+        <classes>
+            <class name="ohrm.JobTest">
+                <methods>
+                    <include name="addJobCategory"/>
+                    <include name="verifySearch"/>
+                </methods>
+            </class>
+            <class name="ohrm.LocationListTest">
+                <methods>
+                    <include name="verifyDeleteIconConfirmationPrompt"/>
+                </methods>
+            </class>
+            <class name="ohrm.UserListTest">
+                <methods>
+                    <include name="verifyTheUserListInAscendingDescendingOrder"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
